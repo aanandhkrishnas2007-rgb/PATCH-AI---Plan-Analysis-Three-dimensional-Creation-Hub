@@ -1,6 +1,8 @@
 # PATCH AI
 ### Plan Analysis & Three-Dimensional Creation Hub
 
+TO EXPERIENCE THE PATCH AI USE THIS LINK : https://patch-ai-plan-analysis-three-dimens.vercel.app
+
 PATCH AI is an AI-powered web application that converts 2D architectural floor plans into interactive 3D house models. It uses Computer Vision and image processing techniques to identify walls, rooms, doors, windows, and dimensions from uploaded blueprints.
 
 The project is developed as a final-year college project for architectural visualization and 3D model generation.
